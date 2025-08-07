@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TradeMind AI - AI Trading Intelligence Platform</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+      body {
+        background-color: #f4f7fa;
+        color: #1f2937;
+        line-height: 1.6;
+      }
+      header {
+        background-color: #0f172a;
+        color: #fff;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header h1 {
+        font-size: 1.8rem;
+        color: #22d3ee;
+      }
+      nav a {
+        color: #cbd5e1;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      nav a:hover {
+        color: #22d3ee;
+      }
+      section {
+        padding: 60px 40px;
+      }
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: linear-gradient(to right, #0f172a, #1e293b);
+        color: #fff;
+      }
+      .hero-text {
+        max-width: 600px;
+      }
+      .hero-text h2 {
+        font-size: 2.5rem;
+        color: #22d3ee;
+        margin-bottom: 20px;
+      }
+      .hero-text p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+      }
+      .hero-text button {
+        background-color: #22d3ee;
+        color: #0f172a;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+      .hero-image img {
+        max-width: 500px;
+      }
+      .features h3,
+      .section-title {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+      .feature-grid,
+      .why-grid,
+      .plan-grid,
+      .trader-grid,
+      .review-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+      .feature,
+      .why,
+      .plan,
+      .trader,
+      .review {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      .feature i,
+      .why i,
+      .trader i {
+        font-size: 2rem;
+        color: #0ea5e9;
+        margin-bottom: 10px;
+      }
+      .plan h4,
+      .trader h4,
+      .review h4 {
+        font-size: 1.4rem;
+        color: #0f172a;
+        margin-bottom: 10px;
+      }
+      .plan .price {
+        font-size: 1.8rem;
+        color: #22d3ee;
+        margin-bottom: 20px;
+      }
+      .plan ul,
+      .trader ul,
+      .review ul {
+        list-style: none;
+        margin-bottom: 20px;
+        padding: 0;
+      }
+      .plan ul li,
+      .trader ul li,
+      .review ul li {
+        margin: 8px 0;
+      }
+      .plan button {
+        background-color: #0ea5e9;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 40px;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      th,
+      td {
+        border: 1px solid #e2e8f0;
+        padding: 12px;
+        text-align: center;
+      }
+      th {
+        background-color: #0f172a;
+        color: #fff;
+      }
+      .mockups img {
+        width: 90%;
+        max-width: 1000px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      footer {
+        background-color: #0f172a;
+        color: #cbd5e1;
+        padding: 30px 40px;
+        text-align: center;
+      }
+      footer a {
+        color: #38bdf8;
+        margin: 0 10px;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>TradeMind AI</h1>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#why">Why Us</a>
+        <a href="#how">How it Works</a>
+        <a href="#plans">Pricing</a>
+        <a href="#mockups">Demo</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#">Login</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Smarter Trading Starts Here</h2>
+        <p>
+          AI-powered insights, strategies, and signals for stocks, crypto,
+          forex, and more. All in one place.
+        </p>
+        <button>Start Free</button>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://dummyimage.com/500x400/0f172a/22d3ee&text=Platform+Mock+UI"
+          alt="Platform UI Mockup"
+        />
+      </div>
+    </section>
+
+    <section id="why">
+      <h3 class="section-title">Why TradeMind AI?</h3>
+      <div class="why-grid">
+        <div class="why">
+          <i class="fas fa-lightbulb"></i>
+          <h4>Real-Time Intelligence</h4>
+          <p>
+            Cutting-edge AI analyzes the market 24/7 to give you actionable
+            signals and insights instantly.
+          </p>
+        </div>
+        <div class="why">
+          <i class="fas fa-cogs"></i>
+          <h4>All-in-One Platform</h4>
+          <p>
+            Eliminate the need for 5+ tools. One dashboard does it all —
+            signals, alerts, journal, and strategies.
+          </p>
+        </div>
+        <div class="why">
+          <i class="fas fa-rocket"></i>
+          <h4>Built for Performance</h4>
+          <p>
+            Track your trades, analyze your edge, and grow as a trader with
+            AI-backed feedback and coaching.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h3 class="section-title">How It Works</h3>
+      <div class="why-grid">
+        <div class="why">
+          <i class="fas fa-user-plus"></i>
+          <h4>Sign Up</h4>
+          <p>
+            Register with Google or email and create your account instantly.
+          </p>
+        </div>
+        <div class="why">
+          <i class="fas fa-layer-group"></i>
+          <h4>Select Plan</h4>
+          <p>
+            Start with the free plan or subscribe to unlock premium features.
+          </p>
+        </div>
+        <div class="why">
+          <i class="fas fa-plug"></i>
+          <h4>Connect & Customize</h4>
+          <p>
+            Link your broker, choose preferences, and receive personalized
+            trading insights.
+          </p>
+        </div>
+        <div class="why">
+          <i class="fas fa-chart-bar"></i>
+          <h4>Trade Smarter</h4>
+          <p>
+            Let AI deliver real-time insights, analysis, and feedback to refine
+            your trades.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h3 class="section-title">Pricing Plans</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Free</th>
+            <th>Pro Trader ($29/mo)</th>
+            <th>Elite Trader ($59/mo)</th>
+            <th>Master Plan ($99/mo)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Signals Per Day</td>
+            <td>2</td>
+            <td>10</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Market Categories</td>
+            <td>1</td>
+            <td>All</td>
+            <td>All</td>
+            <td>All</td>
+          </tr>
+          <tr>
+            <td>Smart Alerts</td>
+            <td>No</td>
+            <td>Email</td>
+            <td>Email, Telegram, Push</td>
+            <td>+ WhatsApp</td>
+          </tr>
+          <tr>
+            <td>AI Trading Plan</td>
+            <td>No</td>
+            <td>Daily</td>
+            <td>Daily + Weekly</td>
+            <td>Full Suite</td>
+          </tr>
+          <tr>
+            <td>Portfolio Analyzer</td>
+            <td>No</td>
+            <td>Add-on</td>
+            <td>Yes</td>
+            <td>Multi-Portfolio</td>
+          </tr>
+          <tr>
+            <td>Strategy Builder</td>
+            <td>No</td>
+            <td>Add-on</td>
+            <td>Yes</td>
+            <td>Collab Mode</td>
+          </tr>
+          <tr>
+            <td>AI Assistant</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Sentiment Scanner</td>
+            <td>No</td>
+            <td>Add-on</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Email</td>
+            <td>Email</td>
+            <td>Standard</td>
+            <td>Priority</td>
+          </tr>
+          <tr>
+            <td><strong>Add-Ons</strong></td>
+            <td colspan="4"></td>
+          </tr>
+          <tr>
+            <td>Telegram Alerts</td>
+            <td colspan="4">$9/mo</td>
+          </tr>
+          <tr>
+            <td>Portfolio Analyzer</td>
+            <td colspan="4">$15/mo</td>
+          </tr>
+          <tr>
+            <td>Sentiment Scanner</td>
+            <td colspan="4">$12/mo</td>
+          </tr>
+          <tr>
+            <td>Strategy Builder</td>
+            <td colspan="4">$19/mo</td>
+          </tr>
+          <tr>
+            <td>Custom Strategy Dev</td>
+            <td colspan="4">From $99 one-time</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h3 class="section-title">Built for All Types of Traders</h3>
+      <div class="trader-grid">
+        <div class="trader">
+          <i class="fas fa-bolt"></i>
+          <h4>Day Traders</h4>
+          <p>Real-time signals and alerts to act instantly.</p>
+        </div>
+        <div class="trader">
+          <i class="fas fa-clock"></i>
+          <h4>Swing Traders</h4>
+          <p>
+            Plan trades over days/weeks with AI support and journal feedback.
+          </p>
+        </div>
+        <div class="trader">
+          <i class="fas fa-landmark"></i>
+          <h4>Position Traders</h4>
+          <p>Understand macro sentiment and get portfolio-level insights.</p>
+        </div>
+        <div class="trader">
+          <i class="fas fa-user-graduate"></i>
+          <h4>Beginners</h4>
+          <p>Use AI assistant and no-code builder to learn and improve.</p>
+        </div>
+        <div class="trader">
+          <i class="fas fa-briefcase"></i>
+          <h4>Pro Traders</h4>
+          <p>Advanced tools for automation, strategy building and analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <h3 class="section-title">What Our Users Say</h3>
+      <div class="review-grid">
+        <div class="review">
+          <h4>Imran R., Dubai</h4>
+          <p>
+            “TradeMind AI changed how I trade. I don’t need 5 apps anymore —
+            it’s all in one place.”
+          </p>
+        </div>
+        <div class="review">
+          <h4>Lina K., London</h4>
+          <p>
+            “My trading accuracy jumped with the AI optimizer and feedback
+            reports.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mockups" id="mockups">
+      <h3 class="section-title">Platform Screens & UI</h3>
+      <img
+        src="https://dummyimage.com/1000x600/ffffff/0ea5e9&text=Platform+Dashboard+Mockup"
+        alt="Mockup UI"
+      />
+    </section>
+
+    <footer>
+      <p>&copy; 2025 TradeMind AI. All rights reserved.</p>
+      <p>
+        <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> |
+        <a href="#">Contact</a>
+      </p>
+    </footer>
+  </body>
+</html>
